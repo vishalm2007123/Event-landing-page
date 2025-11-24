@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Event Landing Page</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0e0f15;
+  color: #ffffff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  position: fixed;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  color: #00d1ff;
+  font-size: 26px;
+}
+
+header nav a {
+  margin-left: 25px;
+  font-size: 16px;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+  background: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30') center/cover no-repeat;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 700px;
+  z-index: 2;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 14px 30px;
+  background: #00d1ff;
+  color: #000;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-block;
+}
+
+section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+section h3 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+section p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: auto;
+  opacity: 0.8;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>EventX</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#speakers">Speakers</a>
+    <a href="#register">Register</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <h2>Annual Tech Innovation Summit 2025</h2>
+    <p>Join industry leaders, creators, and innovators for a day of inspiration and networking.</p>
+    <a href="#register" class="btn">Register Now</a>
+  </div>
+</div>
+
+<section id="about">
+  <h3>About The Event</h3>
+  <p>This event brings together top minds in technology, design, and business to share insights and build connections that shape the future.</p>
+</section>
+
+<section id="speakers">
+  <h3>Speakers</h3>
+  <p>Hear from top industry professionals and thought leaders presenting cutting-edge ideas.</p>
+</section>
+
+<section id="register">
+  <h3>Register</h3>
+  <p>Secure your spot today and be part of an unforgettable experience.</p>
+  <a href="#" class="btn">Join The Event</a>
+</section>
+
+<footer>
+  © 2025 EventX. All Rights Reserved.
+</footer>
+
+</body>
+</html>
